@@ -418,7 +418,7 @@ const productos = [
         categoria: "baterias",
         precio: 1190.00,
         unidad: "unidad",
-        descripcion: "2.56 kWh de almacenamiento para sistemas de 12 V.1.28 kWh, liviana y de larga vida útil. Más ciclos que una de gel.",
+        descripcion: "2.4 kWh de almacenamiento en gel para sistemas de 12 V con alto consumo.",
         imagen: "imagenes/productos/bat/bat_200ah_felicity.jpeg",
         alt: "Batería solar"
     },
@@ -778,7 +778,7 @@ const ofertas = [
     // precioAntes en 0: el S/ 1,600 era de otra batería (200Ah). Pon aquí tu precio regular real.
     { idProducto: 302, etiqueta: "Oferta",          precioAntes: 600 },
     // Ref.: Solar Industries Perú (antes S/ 1,400.00)
-    { idProducto: 304, etiqueta: "Litio",           precioAntes: 950.00 },
+    { idProducto: 304, etiqueta: "Oferta",           precioAntes: 950.00 },
     // Ref.: EcoSolar Perú (antes S/ 505.00)
     { idProducto: 105, etiqueta: "Ideal para el campo", precioAntes: 2300.00 }
 ];
