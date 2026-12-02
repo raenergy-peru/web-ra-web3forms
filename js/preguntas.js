@@ -60,7 +60,7 @@ const temas = [
         preguntas: [
             {
                 pregunta: "¿Cómo hago un pedido?",
-                respuesta: "Agrega los productos al carrito desde el catálogo y pulsa \"Enviar pedido por WhatsApp\". Te confirmamos disponibilidad, precio final y forma de entrega por ese medio."
+                respuesta: "¡Es muy sencillo! Selecciona los productos que deseas desde nuestro catálogo, agrégalos al carrito y haz clic en «Enviar pedido». Podrás contactarnos a través de WhatsApp o correo electrónico. Nuestro equipo te atenderá para confirmar la disponibilidad de los productos, el precio final y coordinar el método de pago y la entrega de tu pedido."
             },
             {
                 pregunta: "¿Los equipos tienen garantía?",
@@ -68,7 +68,7 @@ const temas = [
             },
             {
                 pregunta: "¿Hacen envíos a provincias?",
-                respuesta: "Escríbenos por WhatsApp indicando tu ciudad y te informamos las opciones de envío disponibles y su costo."
+                respuesta: "¡Sí, realizamos envíos a todo el Perú! Trabajamos para que tus equipos lleguen de manera segura hasta tu ciudad. Escríbenos por WhatsApp, indícanos tu ubicación y te brindaremos información sobre las opciones de envío disponibles y sus respectivos costos."
             },
             {
                 pregunta: "¿Dónde puedo ver los productos?",
