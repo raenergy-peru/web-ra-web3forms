@@ -33,129 +33,230 @@ const productos = [
     // =========================
     {
         // Ref. precio: EcoSolar Perú
-        id: 100,
-        nombre: "Kit Solar Iluminación 30W 12V",
-        categoria: "kits",
-        precio: 430.00,
-        unidad: "kit",
-        // COMPLETAR: escribe aquí lo que incluye este kit, una línea por equipo
-        componentes: [],
-        usos: "Iluminación LED en casas de campo, chacras y zonas sin red eléctrica.",
-        imagen: "imagenes/categorias/kits.svg",
-        alt: "Kit solar"
-    },
-    {
-        // Ref. precio: RA Energy (sistema de cotizaciones, KIT631)
         id: 101,
-        nombre: "Kit Solar 100W",
-        categoria: "kits",
-        precio: 1390.00,
-        unidad: "kit",
-        componentes: [
-            "2 Paneles solares monocristalinos monofaciales Sunshine Solar 200W",
-            "1 Inversor ODM Peruvian RC 500W 12V",
-            "1 Controlador PWM Solar Charge Azul 30A",
-            "1 Kit de conexión",
-            "1 Batería de gel Felicity 100Ah 12V"
-        ],
-        usos: "Luces LED, TV, laptop, radio y carga de celulares en casas de campo o como respaldo.",
-        imagen: "imagenes/categorias/kits.svg",
-        alt: "Kit solar"
-    },
-    {
-        // Ref. precio: EcoSolar Perú
-        id: 102,
-        nombre: "Kit Solar 300W · 600Wh/día Onda Modificada",
+        nombre: "Kit Solar Inicial 200W ",
         categoria: "kits",
         precio: 1250.00,
         unidad: "kit",
         // COMPLETAR: escribe aquí lo que incluye este kit, una línea por equipo
-        componentes: [],
-        usos: "Luces LED, TV y carga de celulares (aprox. 600 Wh al día).",
-        imagen: "imagenes/categorias/kits.svg",
+        componentes: [
+            "1 Panel solar de 200W",
+            "1 Controlador PWM 30A",
+            "1 Inversor 500W 12V",
+            "1 Batería 65Ah 12V",
+            "1 Kit de conexión"
+        ],
+        usos: "Iluminación en casas de campo, chacras y zonas sin red eléctrica.",
+        imagen: "imagenes/productos/kits/1.png",
+        alt: "Kit solar"
+    },
+    {
+        // Ref. precio: RA Energy (sistema de cotizaciones, KIT631)
+        id: 102,
+        nombre: "Kit Solar 300W Básico",
+        categoria: "kits",
+        precio: 1600.00,
+        unidad: "kit",
+        componentes: [
+            "1 Panel solar monocristalinos monofaciales 300W",
+            "1 Inversor Peruvian RC 200W 12V",
+            "1 Controlador MPPT 20A",
+            "1 Batería de gel 100Ah 12V",
+            "1 Kit de conexión"
+            
+        ],
+        usos: "Luces LED, TV, radio y carga de celulares en casas de campo o como respaldo.",
+        imagen: "imagenes/productos/kits/2.png",
         alt: "Kit solar"
     },
     {
         // Ref. precio: EcoSolar Perú
         id: 103,
-        nombre: "Kit Solar 180W · 1,080Wh/día Onda Modificada",
+        nombre: "Kit Solar 350W· 1000Wh/día ",
         categoria: "kits",
-        precio: 1499.00,
+        precio: 1700.00,
         unidad: "kit",
         // COMPLETAR: escribe aquí lo que incluye este kit, una línea por equipo
-        componentes: [],
-        usos: "Iluminación, TV, radio y equipos pequeños (hasta 1,080 Wh al día).",
-        imagen: "imagenes/categorias/kits.svg",
+        componentes: [
+            "1 Panel solar monocristalinos monofaciales 350W",
+            "1 Inversor Peruvian RC 1000W 12V",
+            "1 Controlador MPPT 20A",
+            "1 Batería de gel 100Ah 12V",
+            "1 Kit de conexión"
+        ],
+        usos: "Luces LED, TV , carga de celulares, modem wi-fi y laptop (aprox. 700 Wh al día).",
+        imagen: "imagenes/productos/kits/3.png",
         alt: "Kit solar"
     },
     {
-        // Ref. precio: Panel Solar Perú
+        // Ref. precio: EcoSolar Perú
         id: 104,
-        nombre: "Kit Solar 500Wh/día Premium Onda Pura",
+        nombre: "Kit Solar 350W Plus",
         categoria: "kits",
-        precio: 2260.05,
+        precio: 2000.00,
         unidad: "kit",
         // COMPLETAR: escribe aquí lo que incluye este kit, una línea por equipo
-        componentes: [],
-        usos: "Luces, TV y laptop con energía de onda pura, limpia y estable.",
-        imagen: "imagenes/categorias/kits.svg",
+        componentes:[
+            "1 Panel solar monocristalinos monofaciales 350W",
+            "1 Inversor Peruvian RC 2000W 12V",
+            "1 Controlador MPPT 20A",
+            "1 Batería de gel 150Ah 12V",
+            "1 Kit de conexión"
+        ],
+        usos: "Iluminación, TV, radio y equipos pequeños (hasta 1,080 Wh al día).",
+        imagen: "imagenes/productos/kits/4.png",
         alt: "Kit solar"
     },
     {
         // Ref. precio: Panel Solar Perú
         id: 105,
-        nombre: "Kit Solar 2000Wh/día Onda Pura",
+        nombre: "Kit Solar 450W Premium Onda Pura",
         categoria: "kits",
-        precio: 5000.00,
+        precio: 2050.00,
         unidad: "kit",
         // COMPLETAR: escribe aquí lo que incluye este kit, una línea por equipo
-        componentes: [],
-        usos: "Frigobar, TV, licuadora y carga de celulares todos los días.",
-        imagen: "imagenes/categorias/kits.svg",
+        componentes: [
+            "1 Panel solar monocristalinos monofacial 450W",
+            "1 Inversor Onda Pura 2000W 12V",
+            "1 Controlador MPPT 20A",
+            "1 Batería de gel 150Ah 12V",
+            "1 Kit de conexión"
+        ],
+        usos: "Luces, TV y laptop con energía de onda pura, limpia y estable.",
+        imagen: "imagenes/productos/kits/5.png",
         alt: "Kit solar"
     },
     {
-        // Ref. precio: EcoSolar Perú
+        // Ref. precio: Panel Solar Perú
         id: 106,
-        nombre: "Kit Must Solar 3000W · 10,800Wh/día Onda Pura",
+        nombre: "Kit Solar 450W Pro 2000Wh/día Onda Pura",
         categoria: "kits",
-        precio: 6394.00,
+        precio: 3400.00,
         unidad: "kit",
         // COMPLETAR: escribe aquí lo que incluye este kit, una línea por equipo
-        componentes: [],
+        componentes: [
+            "2 Paneles solares monocristalinos monofaciales 450W",
+            "1 Controlador MPPT 30A",
+            "1 Inversor Onda Pura 2000W 24V",
+            "2 Baterías de gel 100Ah 12V",
+            "1 Kit de conexión"
+        ],
         usos: "Una vivienda completa: refrigeradora, lavadora, TV, iluminación y más.",
-        imagen: "imagenes/categorias/kits.svg",
+        imagen: "imagenes/productos/kits/6.png",
         alt: "Kit solar"
     },
     {
         // Ref. precio: EcoSolar Perú
         id: 107,
-        nombre: "Kit Felicity Solar 6000W con Batería de Litio",
+        nombre: "Kit Solar 640W Básico",
         categoria: "kits",
-        precio: 8750.00,
+        precio: 2700.00,
         unidad: "kit",
         // COMPLETAR: escribe aquí lo que incluye este kit, una línea por equipo
-        componentes: [],
-        usos: "Casas aisladas de la red con alto consumo diario (12,400 Wh al día).",
-        imagen: "imagenes/categorias/kits.svg",
+        componentes: [
+            "1 Panel solar monocristalinos monofacial 640W",
+            "1 Controlador MPPT 20A",
+            "1 Inversor Onda Pura 2000W 24V",
+            "2 Baterías de gel 100Ah 12V",
+            "1 Kit de conexión"
+        ],
+        usos: "Frigobar, TV, licuadora y carga de celulares todos los días.",
+        imagen: "imagenes/productos/kits/7.png",
         alt: "Kit solar"
     },
+ {
+        // Ref. precio: EcoSolar Perú
+        id: 108,
+        nombre: "Kit Solar 640W Ultra",
+        categoria: "kits",
+        precio: 4400.00,
+        unidad: "kit",
+        // COMPLETAR: escribe aquí lo que incluye este kit, una línea por equipo
+        componentes: [
+            "2 Paneles solares monocristalinos monofaciales 640W",
+            "1 Controlador MPPT 30A",
+            "1 Inversor Onda Pura 3000W 24V",
+            "2 Baterías de gel 150Ah 12V",
+            "1 Kit de conexión"
+        ],
+        usos: "Una vivienda completa: refrigeradora, laptop, TV, iluminación y más.",
+        imagen: "imagenes/productos/kits/8.png",
+        alt: "Kit solar"
+    },
+
+     {
+        // Ref. precio: EcoSolar Perú
+        id: 109,
+        nombre: "Kit Solar 640W Omega",
+        categoria: "kits",
+        precio: 6520.00,
+        unidad: "kit",
+        // COMPLETAR: escribe aquí lo que incluye este kit, una línea por equipo
+        componentes: [
+            "4 Paneles solares monocristalinos  640W",
+            "1 Inversor Híbrido 4KW 24V",
+            "2 Baterías de gel 200Ah 12V",
+            "1 Kit de conexión"
+        ],
+        usos: "Una vivienda completa: refrigeradora, laptop, TV, iluminación,bomba agua 1.5HP y más.",
+        imagen: "imagenes/productos/kits/9.png",
+        alt: "Kit solar"
+    },
+
+    {
+        // Ref. precio: EcoSolar Perú
+        id: 110,
+        nombre: "Kit Felicity Solar 6KW Prime",
+        categoria: "kits",
+        precio: 9800.00,
+        unidad: "kit",
+        // COMPLETAR: escribe aquí lo que incluye este kit, una línea por equipo
+        componentes: [
+            "4 Paneles solares monocristalinos  750W",
+            "1 Inversor Híbrido 6KW 48V",
+            "4 Baterías de gel 200Ah 12V",
+            "1 Kit de conexión"
+        ],
+        usos: "Casas aisladas de la red con alto consumo diario (12,400 Wh al día).",
+        imagen: "imagenes/productos/kits/10.png",
+        alt: "Kit solar"
+    },
+
     {
         // Ref. precio: Panel Solar Perú
-        id: 108,
-        nombre: "Kit Híbrido Gospower 10kW con Litio 10kWh",
+        id: 111,
+        nombre: "Kit Híbrido Gospower 12kW Prime",
         categoria: "kits",
-        precio: 13930.00,
+        precio: 13200.00,
         unidad: "kit",
         componentes: [
-            "8 Paneles solares de 625W",
-            "1 Inversor híbrido Gospower 10kW",
-            "1 Batería de litio de 10kWh"
+            "6 Paneles solares Monocristalinos de 640W",
+            "1 Inversor híbrido Gospower 12kW 48V",
+            "4 Baterías de Gel de 200Ah",
+            "1 Kit de conexión"
         ],
         usos: "Viviendas y negocios con alto consumo: refrigeradora, lavadora, bombas de agua y equipos de oficina.",
-        imagen: "imagenes/categorias/kits.svg",
+        imagen: "imagenes/productos/kits/11.png",
         alt: "Kit solar"
     },
+       {
+        // Ref. precio: Panel Solar Perú
+        id: 112,
+        nombre: "Kit Híbrido Gospower 12kW con bateria Litio 18kW",
+        categoria: "kits",
+        precio: 19550.00,
+        unidad: "kit",
+        componentes: [
+            "12 Paneles solares Monocristalinos de 630W",
+            "1 Inversor híbrido Gospower 12kW",
+            "1 Batería de litio de 350Ah-51V",
+            "1 Kit de conexión"
+        ],
+        usos: "Viviendas y negocios con alto consumo: refrigeradora, lavadora, bombas de agua, equipos de oficina o industriales.",
+        imagen: "imagenes/productos/kits/12.png",
+        alt: "Kit solar"
+    },
+
 
     // =========================
     // PANELES SOLARES
@@ -252,9 +353,23 @@ const productos = [
     // =========================
     // BATERÍAS
     // =========================
+    
+    
     {
         // Ref. precio: Solar Industries Perú
         id: 300,
+        nombre: "Batería AGM 12V 65Ah ",
+        categoria: "baterias",
+        precio: 450.00,
+        unidad: "unidad",
+        descripcion: "Adecuado para UPS / EPS, telecomunicaciones, redes eléctricas, equipos médicos, iluminación de emergencia y aplicaciones de sistemas de seguridad..",
+        imagen: "imagenes/productos/bat/bat_65ah_km.jpeg",
+        alt: "Batería solar"
+    },
+    
+    {
+        // Ref. precio: Solar Industries Perú
+        id: 301,
         nombre: "Batería GEL 12V 100Ah Voltpower",
         categoria: "baterias",
         precio: 590.00,
@@ -265,7 +380,7 @@ const productos = [
     },
     {
         // Ref. precio: Solar Industries Perú
-        id: 301,
+        id: 302,
         nombre: "Batería GEL 12V 100Ah Felicity Solar",
         categoria: "baterias",
         precio: 600.00,
@@ -276,7 +391,7 @@ const productos = [
     },
     {
         // Ref. precio: EcoSolar Perú
-        id: 302,
+        id: 303,
         nombre: "Batería GEL 12V 150Ah Voltpower",
         categoria: "baterias",
         precio: 870.00,
@@ -287,7 +402,7 @@ const productos = [
     },
     {
         // Ref. precio: EcoSolar Perú
-        id: 303,
+        id: 304,
         nombre: "Batería GEL 12V 150Ah Felicity Solar",
         categoria: "baterias",
         precio: 895.00,
@@ -298,46 +413,58 @@ const productos = [
     },
     {
         // Ref. precio: Solar Industries Perú
-        id: 304,
-        nombre: "Batería Litio LiFePO4 12V 100Ah Felicity Solar",
-        categoria: "baterias",
-        precio: 1023.31,
-        unidad: "unidad",
-        descripcion: "1.28 kWh, liviana y de larga vida útil. Más ciclos que una de gel.",
-        imagen: "imagenes/categorias/baterias.svg",
-        alt: "Batería solar"
-    },
-    {
-        // Ref. precio: Solar Industries Perú
         id: 305,
-        nombre: "Batería Litio LiFePO4 12V 200Ah Felicity Solar",
+        nombre: "Batería GEL 12V 200Ah Felicity Solar",
         categoria: "baterias",
-        precio: 1423.73,
+        precio: 1190.00,
         unidad: "unidad",
-        descripcion: "2.56 kWh de almacenamiento en litio para sistemas de 12 V.",
-        imagen: "imagenes/categorias/baterias.svg",
+        descripcion: "2.56 kWh de almacenamiento para sistemas de 12 V.1.28 kWh, liviana y de larga vida útil. Más ciclos que una de gel.",
+        imagen: "imagenes/productos/bat/bat_200ah_felicity.jpeg",
         alt: "Batería solar"
     },
     {
         // Ref. precio: Solar Industries Perú
         id: 306,
-        nombre: "Batería Litio 25.6V 100Ah Felicity Solar",
+        nombre: "Batería Gel 12V 300Ah ",
         categoria: "baterias",
-        precio: 2224.58,
+        precio: 1450.00,
         unidad: "unidad",
-        descripcion: "2.56 kWh a 24 V. Ideal para inversores cargadores de 24 V.",
-        imagen: "imagenes/categorias/baterias.svg",
+        descripcion: "Gran capacidad en gel para sistemas aislados con alto consumo(3.6 kWh).",
+        imagen: "imagenes/productos/bat/bat_300ah_gel.webp",
         alt: "Batería solar"
     },
     {
         // Ref. precio: Solar Industries Perú
         id: 307,
+        nombre: "Batería Litio 25.6V 100Ah Felicity Solar",
+        categoria: "baterias",
+        precio: 2600.00,
+        unidad: "unidad",
+        descripcion: "2.56 kWh a 24 V. Ideal para inversores cargadores de 24 V.",
+        imagen: "imagenes/productos/bat/bat_24v_100ah_felicity_litio.jpg",
+        alt: "Batería solar"
+    },
+    {
+        // Ref. precio: Solar Industries Perú
+        id: 308,
         nombre: "Batería Litio 51.2V 100Ah Felicity Solar",
         categoria: "baterias",
-        precio: 3203.39,
+        precio: 3550.00,
         unidad: "unidad",
-        descripcion: "5.12 kWh a 48 V para sistemas híbridos residenciales.",
-        imagen: "imagenes/categorias/baterias.svg",
+        descripcion: "5.12 kWh a 48 V para sistemas híbridos residenciales,puede durar hasta 6000 ciclos.",
+        imagen: "imagenes/productos/bat/bat_48V_100ah_litio_felicity.webp",
+        alt: "Batería solar"
+    },
+
+      {
+        // Ref. precio: Solar Industries Perú
+        id: 309,
+        nombre: "Batería Litio LiFePO4 51.2V 200Ah ",
+        categoria: "baterias",
+        precio: 5700.00,
+        unidad: "unidad",
+        descripcion: "Bateria con pantalla táctil integrada, diseñada para sistemas solares residenciales, comerciales y aplicaciones industriales exigentes",
+        imagen: "imagenes/productos/bat/bat_48V_200ah_litio_gospower.webp",
         alt: "Batería solar"
     },
 
@@ -417,33 +544,46 @@ const productos = [
         categoria: "controladores",
         precio: 620.00,
         unidad: "unidad",
-        descripcion: "Multivoltaje 12/24/48 V para sistemas grandes y arreglos de paneles paralelo.",
+        descripcion: "Multivoltaje 12/24/48 V para sistemas grandes y arreglos de grandes paneles.",
         imagen: "imagenes/productos/controlador/controlador_80A_mppt_rc.webp",
         alt: "Controlador de carga"
     },
     {
         // Ref. precio: EcoSolar Perú
         id: 407,
-        nombre: "Controlador MPPT 120A Felicity Solar",
+        nombre: "Controlador e Carga LD Solar 30A 12/24V",
         categoria: "controladores",
-        precio: 870.00,
+        precio: 130.00,
         unidad: "unidad",
-        descripcion: "Alta corriente para bancos de baterías y arreglos grandes de paneles.",
-        imagen: "imagenes/categorias/controladores.svg",
+        descripcion:"Uno de los modelos con mejores funciones y relación calidad-precio,puede emplearlo en sistemas de 12 o de 24V.",
+       // descripcion: "Alta corriente para bancos de baterías y arreglos grandes de paneles.",
+        imagen: "imagenes/productos/controlador/controlador_30A_pwm_ldsolar.webp",
         alt: "Controlador de carga"
     },
 
     // =========================
     // INVERSORES
     // =========================
+     {
+        // Ref. precio: EcoSolar Perú
+        id: 499,
+        nombre: "Inversor 300W ODM 12V",
+        categoria: "inversores",
+        precio: 160.00,
+        unidad: "unidad",
+        descripcion: "Convierte los 12V de la batería en 220 V para equipos pequeños.",
+        imagen: "imagenes/productos/inversor/inversor_300w_odm.jpeg",
+        alt: "Inversor solar"
+    },
+    
     {
         // Ref. precio: EcoSolar Perú
         id: 500,
-        nombre: "Inversor 500W ODP 12V/24V",
+        nombre: "Inversor 500W 12V",
         categoria: "inversores",
-        precio: 200.00,
+        precio: 180.00,
         unidad: "unidad",
-        descripcion: "Convierte los 12 o 24 V de la batería en 220 V para equipos pequeños.",
+        descripcion: "Convierte los 12V de la batería en 220 V para equipos pequeños.",
         imagen: "imagenes/productos/inversor/inversor_500w.webp",
         alt: "Inversor solar"
     },
@@ -452,21 +592,46 @@ const productos = [
         id: 501,
         nombre: "Inversor 1000W ODP 12V/24V",
         categoria: "inversores",
-        precio: 590.00,
+        precio: 350.00,
         unidad: "unidad",
-        descripcion: "Convierte los 12 o 24 V de la batería en 220 V para TV, laptop y luces.",
-        imagen: "imagenes/productos/inversor/inversor_1000w.jpg",
+        descripcion: "Inversor multiuso de onda senoidal pura con una potencia máxima de 1000W, ideal para trabajar con baterías con una tensión de 12V.",
+        imagen: "imagenes/productos/inversor/inversor_1000w_odp.jpeg",
         alt: "Inversor solar"
     },
+
+     {
+        // Ref. precio: EcoSolar Perú
+        id: 502,
+        nombre: "Inversor 2000W ODP 12V/24V",
+        categoria: "inversores",
+        precio: 650.00,
+        unidad: "unidad",
+        descripcion: "diseñado para convertir corriente (DC)  a corriente alterna (AC) de 220V/230V con una onda sinusoidal pura, ideal para equipos electrónicos sensible.",
+        imagen: "imagenes/productos/inversor/inversor_2000w_odp.webp",
+        alt: "Inversor solar"
+    },
+
+    {
+        // Ref. precio: EcoSolar Perú
+        id: 503,
+        nombre: "Inversor 3000W ODP 12V/24V",
+        categoria: "inversores",
+        precio: 790.00,
+        unidad: "unidad",
+        descripcion: "Convertidor de corriente continua (DC) de 12/24VDC a corriente alterna (AC) de 220V, generando una onda senoidal pura para alimentar electrodomésticos y equipos sensibles..",
+        imagen: "imagenes/productos/inversor/inversor_3000w_odp.jpeg",
+        alt: "Inversor solar"
+    },
+
     {
         // Ref. precio: EcoSolar Perú
         id: 502,
-        nombre: "Inversor Híbrido 2000W 24V Felicity",
+        nombre: "Inversor Híbrido 2KW 24V Felicity",
         categoria: "inversores",
         precio: 1150.00,
         unidad: "unidad",
         descripcion: "2 kW con MPPT integrado. Ideal para casas de campo de 24 V.",
-        imagen: "imagenes/categorias/inversores.svg",
+        imagen: "imagenes/productos/inversor/inversor_24v_2kw_felicity.png",
         alt: "Inversor solar"
     },
     {
@@ -477,7 +642,7 @@ const productos = [
         precio: 1450.00,
         unidad: "unidad",
         descripcion: "4 kW en 24 V con entrada 60V-500Vdc para una vivienda familiar.",
-        imagen: "imagenes/productos/inversor/inversor_4kw_felicity.png",
+        imagen: "imagenes/productos/inversor/inversor_24v_4kw_felicity.png",
         alt: "Inversor solar"
     },
     {
@@ -488,7 +653,7 @@ const productos = [
         precio: 1950.00,
         unidad: "unidad",
         descripcion: "Inversor de 6 kW con controlador MPPT integrado: todo en un equipo.",
-        imagen: "imagenes/productos/inversor/inversor_6kw_gospower.jpg",
+        imagen: "imagenes/productos/inversor/inversor_48v_6kw_gosspower.png",
         alt: "Inversor solar"
     },
     {
@@ -499,7 +664,7 @@ const productos = [
         precio: 3950.00,
         unidad: "unidad",
         descripcion: "12 kW para negocios y viviendas grandes con alto consumo.",
-        imagen: "imagenes/productos/inversor/inversor_12kw_felicity.jpeg",
+        imagen: "imagenes/productos/inversor/inversor_48v_12kw_felicity.webp",
         alt: "Inversor solar"
     },
 
@@ -509,70 +674,70 @@ const productos = [
     {
         // Ref. precio: EcoSolar Perú
         id: 600,
-        nombre: "Farola Solar 60W con Sensor de Movimiento",
+        nombre: "Reflector Solar 300W CN-L3916T-3 ",
         categoria: "luminarias",
-        precio: 170.00,
+        precio: 160.00,
         unidad: "unidad",
         descripcion: "Se enciende sola al anochecer y aumenta su brillo al detectar movimiento.",
-        imagen: "imagenes/categorias/luminarias.svg",
+        imagen: "imagenes/productos/luminaria/REFLECTOR SOLAR CN-L3916T-3 CAFINI 300W.webp",
         alt: "Farola solar"
     },
     {
         // Ref. precio: EcoSolar Perú
         id: 601,
-        nombre: "Farola Solar 90W con Sensor de Movimiento",
+        nombre: "Reflector Solar CN-L3944 CAFINI",
         categoria: "luminarias",
-        precio: 220.00,
+        precio: 320.00,
         unidad: "unidad",
-        descripcion: "Para patios, cocheras y pasadizos. Sin cables ni recibo de luz.",
-        imagen: "imagenes/categorias/luminarias.svg",
+        descripcion: "1200 w Para patios, cocheras y pasadizos. Sin cables ni recibo de luz.",
+        imagen: "imagenes/productos/luminaria/CN-L3944.jpeg",
         alt: "Farola solar"
     },
     {
         // Ref. precio: EcoSolar Perú
         id: 602,
-        nombre: "Farola Solar 100W",
+        nombre: "Pastoral Solar CN-L2015T 1000W",
         categoria: "luminarias",
-        precio: 230.00,
+        precio: 290.00,
         unidad: "unidad",
         descripcion: "Panel y batería integrados. Instalación rápida en poste o pared.",
-        imagen: "imagenes/categorias/luminarias.svg",
+        imagen: "imagenes/productos/luminaria/CN-L2015T.jpeg",
         alt: "Farola solar"
     },
     {
         // Ref. precio: EcoSolar Perú
         id: 603,
-        nombre: "Farola Solar 120W con Sensor de Movimiento",
+        nombre: "Pastoral Solar  CN-L2040T10",
         categoria: "luminarias",
-        precio: 270.00,
+        precio: 310.00,
         unidad: "unidad",
-        descripcion: "Mayor cobertura para calles internas, chacras y estacionamientos.",
-        imagen: "imagenes/categorias/luminarias.svg",
+        descripcion: "Mayor cobertura 2000 w para calles internas, chacras y estacionamientos.",
+        imagen: "imagenes/productos/luminaria/CN-L2040T10.webp",
         alt: "Farola solar"
     },
     {
         // Ref. precio: EcoSolar Perú
         id: 604,
-        nombre: "Farola Solar 180W con Sensor de Movimiento",
+        nombre: "Pastoral Solar Solarextrem 400W",
         categoria: "luminarias",
-        precio: 290.00,
+        precio: 360.00,
         unidad: "unidad",
         descripcion: "Iluminación potente para exteriores amplios con sensor de presencia.",
-        imagen: "imagenes/categorias/luminarias.svg",
+        imagen: "imagenes/productos/luminaria/Pastoral_Solar_Solarextrem_400W.webp",
         alt: "Farola solar"
     },
     {
         // Ref. precio: EcoSolar Perú
         id: 605,
-        nombre: "Farola Solar 200W con Sensor de Movimiento",
+        nombre: "PASTORAL SE-71100KD SOLAREXTREM 1000W",
         categoria: "luminarias",
-        precio: 330.00,
+        precio: 520.00,
         unidad: "unidad",
-        descripcion: "Ideal para alumbrado de calles, losas deportivas y condominios.",
-        imagen: "imagenes/categorias/luminarias.svg",
+        descripcion: "Ideal para alumbrado de calles, losas deportivas y condominios de 300 a 400 m2.",
+        imagen: "imagenes/productos/luminaria/PASTORAL_SE-71100KD_SOLAREXTREM_1000W.webp",
         alt: "Farola solar"
     },
-    {
+    /*{
         // Ref. precio: EcoSolar Perú
         id: 606,
         nombre: "Farola Solar 240W con Sensor de Movimiento",
@@ -594,6 +759,7 @@ const productos = [
         imagen: "imagenes/categorias/luminarias.svg",
         alt: "Farola solar"
     }
+        */
 ];
 
 
@@ -606,15 +772,15 @@ const productos = [
 
 const ofertas = [
     // Ref.: EcoSolar Perú (antes S/ 14,560.00)
-    { idProducto: 106, etiqueta: "Kit más vendido", precioAntes: 14560.00 },
+    { idProducto: 106, etiqueta: "Kit más vendido", precioAntes: 3700.00 },
     // precioAntes en 0: el S/ 2,400 era de otro inversor. Pon aquí tu precio regular real.
-    { idProducto: 503, etiqueta: "Oferta",          precioAntes: 0 },
+    { idProducto: 503, etiqueta: "Oferta",          precioAntes: 1550 },
     // precioAntes en 0: el S/ 1,600 era de otra batería (200Ah). Pon aquí tu precio regular real.
-    { idProducto: 302, etiqueta: "Oferta",          precioAntes: 0 },
+    { idProducto: 302, etiqueta: "Oferta",          precioAntes: 600 },
     // Ref.: Solar Industries Perú (antes S/ 1,400.00)
-    { idProducto: 304, etiqueta: "Litio",           precioAntes: 1400.00 },
+    { idProducto: 304, etiqueta: "Litio",           precioAntes: 950.00 },
     // Ref.: EcoSolar Perú (antes S/ 505.00)
-    { idProducto: 100, etiqueta: "Ideal para el campo", precioAntes: 505.00 }
+    { idProducto: 105, etiqueta: "Ideal para el campo", precioAntes: 2300.00 }
 ];
 
 
