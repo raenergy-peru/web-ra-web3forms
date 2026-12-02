@@ -1,0 +1,23 @@
+LOGOS DE MARCAS PARA EL CARRUSEL
+================================
+Guarda aquí los logos con estos nombres exactos (minúsculas, sin espacios):
+
+  gospower.png
+  victron-energy.png
+  longi.png
+  jinko-solar.png
+  ja-solar.png
+  must.png
+  trina-solar.png
+  growatt.png
+  tensite.png
+  felicity.png
+  invt.png
+  huawei.png
+
+Recomendaciones:
+- Usa el logo oficial que te entrega cada marca o su distribuidor
+  (kit de prensa / material de distribuidores).
+- Fondo transparente (PNG o SVG), horizontal, unos 300 x 120 px.
+- Si prefieres otro formato (.svg o .webp), cambia la extensión en js/datos.js (const marcas).
+- Mientras un logo no exista, el carrusel muestra el nombre de la marca en texto.

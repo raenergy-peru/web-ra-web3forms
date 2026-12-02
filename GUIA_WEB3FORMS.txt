@@ -1,0 +1,129 @@
+=====================================================
+ RA ENERGY - FORMULARIO CON CORREO (WEB3FORMS) + WHATSAPP
+ Guía paso a paso
+=====================================================
+
+Con Web3Forms NO necesitas Worker, ni secretos en Cloudflare, ni
+mover carpetas. La estructura de tu proyecto queda igual que hoy:
+
+web_ra_v1/
+├── index.html      <- formulario con los 2 botones
+├── style.css       <- estilos de los botones y mensajes
+├── js/             <- config.js y principal.js cambiaron
+├── imagenes/       <- (tuyas, no cambian)
+└── GUIA_WEB3FORMS.txt
+
+
+PASO 1 - Obtener tu Access Key (2 minutos)
+------------------------------------------
+1. Entra a https://web3forms.com
+2. En la portada, en el cuadro "Create your Access Key", escribe el
+   correo donde quieres RECIBIR las consultas y pulsa el botón.
+3. Revisa ese correo (y SPAM): te llega un código parecido a
+   a1b2c3d4-e5f6-7890-abcd-ef1234567890
+   Esa es tu Access Key. No necesitas contraseña ni cuenta.
+
+
+PASO 2 - Pegar la Access Key en tu proyecto
+-------------------------------------------
+Archivo: js/config.js
+Busca esta línea:
+
+   export const WEB3FORMS_ACCESS_KEY = "";
+
+y pega tu código ENTRE LAS COMILLAS:
+
+   export const WEB3FORMS_ACCESS_KEY = "a1b2c3d4-e5f6-7890-abcd-ef1234567890";
+
+(Opcional) En el mismo archivo puedes cambiar:
+   ASUNTO_CORREO     -> asunto del correo que recibes
+   NOMBRE_REMITENTE  -> nombre que aparece como remitente
+
+¿Es seguro que la clave esté en la página? Sí. Esa clave solo sirve
+para ENVIARTE mensajes a tu correo; nadie puede leer tus correos ni
+cambiar el destino con ella. Por eso Web3Forms está pensado para usarse
+desde el navegador.
+
+
+PASO 3 - Reemplazar los archivos
+--------------------------------
+Copia sobre tu carpeta web_ra_v1:
+   index.html, style.css y la carpeta js completa.
+Tu carpeta imagenes NO cambia.
+
+Si antes moviste todo a public/ por la opción Resend, NO uses esa
+estructura con esta versión: index.html debe estar en la raíz, como
+siempre (o dentro de public/ solo si mantienes el wrangler.jsonc).
+
+
+PASO 4 - Probar en tu laptop con Live Server
+--------------------------------------------
+A diferencia de Resend, Web3Forms SÍ funciona con Live Server.
+1. Abre index.html con Live Server.
+2. Llena el formulario y pulsa "Enviar por correo".
+3. Debe aparecer: "¡Gracias! Recibimos tu consulta..."
+4. Revisa tu correo (la primera vez puede llegar a SPAM: márcalo como
+   "No es spam" para que los siguientes lleguen a la bandeja).
+5. Pulsa "Enviar por WhatsApp" para comprobar que se abre WhatsApp.
+
+
+PASO 5 - Subir a GitHub (y Cloudflare se actualiza solo)
+--------------------------------------------------------
+   git add .
+   git commit -m "Formulario con envío por correo (Web3Forms) y WhatsApp"
+   git push
+
+Espera 1-2 minutos y prueba de nuevo en tu web publicada.
+
+
+CÓMO SE VE EL CORREO QUE RECIBES
+--------------------------------
+Asunto: Nueva consulta desde la web - RA Energy: Juan Pérez
+   Nombre: Juan Pérez
+   Teléfono: 987654321
+   Email: cliente@gmail.com
+   Le interesa: Kit solar completo
+   Consulta: Quiero un kit para mi casa de campo
+Para contestarle al cliente pulsa "Responder": la respuesta le llega
+directamente a él.
+
+
+PROBLEMAS FRECUENTES
+--------------------
+"El envío por correo aún no está configurado"
+ -> No pegaste la Access Key en js/config.js, o quedó fuera de las
+    comillas. Revisa el PASO 2.
+
+"No pudimos enviar tu consulta por correo"
+ -> Abre la consola del navegador (F12 -> Console) y busca
+    "Web3Forms respondió". Lo más común:
+    * "Invalid access key" -> el código está mal copiado.
+    * Sin internet o bloqueado por una extensión (bloqueador de
+      anuncios): prueba en otra ventana o navegador.
+
+"Se enviaron muchas consultas seguidas"
+ -> Web3Forms limita envíos muy seguidos. Espera unos minutos.
+
+No llega nada al correo pero la web dice "¡Gracias!"
+ -> Revisa SPAM y la carpeta "Promociones" de Gmail.
+ -> Confirma que la Access Key corresponde al correo correcto
+    (pide una nueva en web3forms.com si tienes dudas).
+
+
+LÍMITES DEL PLAN GRATIS
+-----------------------
+El plan gratuito tiene un límite mensual de envíos (suficiente para
+consultas de clientes de una tienda). Revisa el límite actual en
+https://web3forms.com/#pricing. Si lo superas, el botón de WhatsApp
+sigue funcionando siempre.
+
+
+DÓNDE CAMBIAR CADA COSA
+-----------------------
+- Access Key / correo que recibe ....... js/config.js -> WEB3FORMS_ACCESS_KEY
+  (para cambiar de correo, pide una nueva Access Key con el nuevo correo)
+- Asunto del correo .................... js/config.js -> ASUNTO_CORREO
+- Nombre del remitente ................. js/config.js -> NOMBRE_REMITENTE
+- Número de WhatsApp ................... js/config.js -> NUMERO_WHATSAPP
+- Textos de los mensajes del formulario  js/principal.js
+                                         (función inicializarFormulario)
