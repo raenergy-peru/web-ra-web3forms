@@ -64,7 +64,7 @@ const temas = [
             },
             {
                 pregunta: "¿Los equipos tienen garantía?",
-                respuesta: "Sí, cuentan con la garantía del fabricante. El plazo depende de la marca y del tipo de equipo; te lo indicamos en tu cotización."
+                respuesta: "¡Por supuesto! Todos nuestros equipos cuentan con doble respaldo: la garantía otorgada directamente por el fabricante, según la marca y el tipo de equipo, y una garantía adicional de 6 meses por parte de nuestra tienda. Así podrás realizar tu compra con mayor tranquilidad y confianza."
             },
             {
                 pregunta: "¿Hacen envíos a provincias?",
