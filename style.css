@@ -1802,3 +1802,22 @@ section#catalogo .tarjeta-producto .tarjeta-acciones .btn-agregar{
     section#catalogo .tarjeta-kit .tarjeta-imagen img,
     section#catalogo .tarjeta-kit:hover .tarjeta-imagen img{ transform: none; }
 }
+
+/*==================================================*/
+/*FOOTER: línea de derechos centrada (el botón flotante de WhatsApp no la tapa)*/
+/*==================================================*/
+footer#pie .pie-inferior{
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 0.8rem;
+}
+@media (max-width: 640px){
+    footer#pie .pie-inferior{
+        align-items: center;
+    }
+    footer#pie .pie-inferior p{
+        padding: 0 3.2rem;   /*espacio para el botón "volver arriba"*/
+    }
+}
