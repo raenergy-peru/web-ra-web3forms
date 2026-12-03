@@ -47,7 +47,7 @@ const productos = [
             "1 Kit de conexión"
         ],
         usos: "Iluminación en casas de campo, chacras y zonas sin red eléctrica.",
-        imagen: "imagenes/productos/kits/1.png",
+        imagen: "imagenes/productos/kits/1.webp",
         alt: "Kit solar"
     },
     {
@@ -66,7 +66,7 @@ const productos = [
             
         ],
         usos: "Luces LED, TV, radio y carga de celulares en casas de campo o como respaldo.",
-        imagen: "imagenes/productos/kits/2.png",
+        imagen: "imagenes/productos/kits/2.webp",
         alt: "Kit solar"
     },
     {
@@ -85,7 +85,7 @@ const productos = [
             "1 Kit de conexión"
         ],
         usos: "Luces LED, TV , carga de celulares, modem wi-fi y laptop (aprox. 700 Wh al día).",
-        imagen: "imagenes/productos/kits/3.png",
+        imagen: "imagenes/productos/kits/3.webp",
         alt: "Kit solar"
     },
     {
@@ -104,7 +104,7 @@ const productos = [
             "1 Kit de conexión"
         ],
         usos: "Iluminación, TV, radio y equipos pequeños (hasta 1,080 Wh al día).",
-        imagen: "imagenes/productos/kits/4.png",
+        imagen: "imagenes/productos/kits/4.webp",
         alt: "Kit solar"
     },
     {
@@ -123,7 +123,7 @@ const productos = [
             "1 Kit de conexión"
         ],
         usos: "Luces, TV y laptop con energía de onda pura, limpia y estable.",
-        imagen: "imagenes/productos/kits/5.png",
+        imagen: "imagenes/productos/kits/5.webp",
         alt: "Kit solar"
     },
     {
@@ -142,7 +142,7 @@ const productos = [
             "1 Kit de conexión"
         ],
         usos: "Una vivienda completa: refrigeradora, lavadora, TV, iluminación y más.",
-        imagen: "imagenes/productos/kits/6.png",
+        imagen: "imagenes/productos/kits/6.webp",
         alt: "Kit solar"
     },
     {
@@ -161,7 +161,7 @@ const productos = [
             "1 Kit de conexión"
         ],
         usos: "Frigobar, TV, licuadora y carga de celulares todos los días.",
-        imagen: "imagenes/productos/kits/7.png",
+        imagen: "imagenes/productos/kits/7.webp",
         alt: "Kit solar"
     },
  {
@@ -180,7 +180,7 @@ const productos = [
             "1 Kit de conexión"
         ],
         usos: "Una vivienda completa: refrigeradora, laptop, TV, iluminación y más.",
-        imagen: "imagenes/productos/kits/8.png",
+        imagen: "imagenes/productos/kits/8.webp",
         alt: "Kit solar"
     },
 
@@ -199,7 +199,7 @@ const productos = [
             "1 Kit de conexión"
         ],
         usos: "Una vivienda completa: refrigeradora, laptop, TV, iluminación,bomba agua 1.5HP y más.",
-        imagen: "imagenes/productos/kits/9.png",
+        imagen: "imagenes/productos/kits/9.webp",
         alt: "Kit solar"
     },
 
@@ -218,7 +218,7 @@ const productos = [
             "1 Kit de conexión"
         ],
         usos: "Casas aisladas de la red con alto consumo diario (12,400 Wh al día).",
-        imagen: "imagenes/productos/kits/10.png",
+        imagen: "imagenes/productos/kits/10.webp",
         alt: "Kit solar"
     },
 
@@ -236,7 +236,7 @@ const productos = [
             "1 Kit de conexión"
         ],
         usos: "Viviendas y negocios con alto consumo: refrigeradora, lavadora, bombas de agua y equipos de oficina.",
-        imagen: "imagenes/productos/kits/11.png",
+        imagen: "imagenes/productos/kits/11.webp",
         alt: "Kit solar"
     },
        {
@@ -253,7 +253,7 @@ const productos = [
             "1 Kit de conexión"
         ],
         usos: "Viviendas y negocios con alto consumo: refrigeradora, lavadora, bombas de agua, equipos de oficina o industriales.",
-        imagen: "imagenes/productos/kits/12.png",
+        imagen: "imagenes/productos/kits/12.webp",
         alt: "Kit solar"
     },
 
